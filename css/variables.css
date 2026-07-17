@@ -1,0 +1,156 @@
+/* ============================================
+   MRFlix Design Tokens
+   Inspired by Netflix dark cinematic aesthetic
+   ============================================ */
+
+:root {
+  /* ── Background Colors ── */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #141414;
+  --bg-tertiary: #1a1a1a;
+  --bg-card: #1c1c1c;
+  --bg-card-hover: #222222;
+  --bg-surface: #181818;
+  --bg-input: #333333;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-modal: rgba(0, 0, 0, 0.85);
+  --bg-glass: rgba(20, 20, 20, 0.85);
+  --bg-navbar: rgba(10, 10, 10, 0.92);
+
+  /* ── Brand Colors ── */
+  --accent-red: #e50914;
+  --accent-red-hover: #f6121d;
+  --accent-red-dark: #b20710;
+  --accent-red-glow: rgba(229, 9, 20, 0.3);
+  --accent-red-subtle: rgba(229, 9, 20, 0.15);
+
+  /* ── Text Colors ── */
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --text-muted: #808080;
+  --text-dim: #5a5a5a;
+  --text-link: #e50914;
+  --text-link-hover: #f6121d;
+
+  /* ── Status Colors ── */
+  --success: #46d369;
+  --success-bg: rgba(70, 211, 105, 0.12);
+  --warning: #f5c518;
+  --warning-bg: rgba(245, 197, 24, 0.12);
+  --error: #e87c03;
+  --error-bg: rgba(232, 124, 3, 0.12);
+  --info: #0080ff;
+  --info-bg: rgba(0, 128, 255, 0.12);
+
+  /* ── Border Colors ── */
+  --border-color: #333333;
+  --border-light: #444444;
+  --border-subtle: #222222;
+  --border-focus: #e50914;
+
+  /* ── Typography ── */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --fs-xs: 0.7rem;
+  --fs-sm: 0.8rem;
+  --fs-base: 0.95rem;
+  --fs-md: 1.05rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+  --fs-4xl: 3.2rem;
+  --fs-hero: 4rem;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-black: 900;
+
+  --lh-tight: 1.2;
+  --lh-base: 1.5;
+  --lh-relaxed: 1.7;
+
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.05em;
+  --ls-logo: 0.12em;
+
+  /* ── Spacing ── */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* ── Border Radius ── */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 50%;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 16px 50px rgba(0, 0, 0, 0.7);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 15px var(--accent-red-glow);
+  --shadow-glow: 0 0 20px var(--accent-red-glow);
+  --shadow-input-focus: 0 0 0 2px var(--accent-red-glow);
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index Scale ── */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+  --z-tooltip: 700;
+
+  /* ── Sizes ── */
+  --navbar-height: 64px;
+  --sidebar-width: 280px;
+  --card-width: 240px;
+  --card-height: 135px;
+  --max-width: 1400px;
+  --content-width: 1200px;
+
+  /* ── NUEVEFLIX / Stitch Brand Colors ── */
+  --nf-red: #D62839;
+  --nf-red-hover: #F03A4C;
+  --nf-red-glow: rgba(214, 40, 57, 0.4);
+  --nf-surface-0: #0A0A0A;
+  --nf-surface-1: #131313;
+  --nf-surface-2: #1A1A1A;
+  --nf-surface-3: #2A2A2A;
+  --nf-surface-4: #353534;
+  --nf-glass-border: rgba(255, 255, 255, 0.08);
+  --nf-glass-border-hover: rgba(255, 255, 255, 0.20);
+
+  /* ── Accesibilidad ── */
+  --font-dyslexic: 'OpenDyslexic', 'Comic Sans MS', sans-serif;
+  --font-display-sora: 'Sora', -apple-system, sans-serif;
+
+  /* ── Actualización tipografías base ── */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ── Accesibilidad visual ── */
+  --reading-guide-color: rgba(214, 40, 57, 0.08);
+  --focus-outline-color: #D62839;
+}
